@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noxxus - Imobiliária</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+ 
+<body>
+    <header class="menu">
+        <div class="caixa-logo">
+            <img src="img/imagem-noxxus.png" alt="Noxxus Logo" class="logo">
+        </div>
+    </header>
+ 
+    <main class="principal">
+        <div class="carrossel">
+            <div class="foto animada">
+                <img src="img/foto1.jpeg" alt="Imóvel 1">
+            </div>
+            <div class="foto animada">
+                <img src="img/foto2.jpeg" alt="Imóvel 2">
+            </div>
+            <div class="foto animada">
+                <img src="img/foto3.jpeg" alt="Imóvel 3">
+            </div>
+            <div class="foto animada">
+                <img src="img/foto4.jpeg" alt="Imóvel 4">
+            </div>
+            <div class="foto animada">
+                <img src="img/foto5.jpeg" alt="Imóvel 5">
+            </div>
+        </div>
+ 
+        <section class="formulario">
+            <form>
+                <div class="campo">
+                    <label>NOME COMPLETO:</label>
+                    <input type="text" id="nome" placeholder="Ex: João Silva Pereira">
+                </div>
+                <div class="campo">
+                    <label>TELEFONE:</label>
+                    <input type="tel" id="telefone" placeholder="Ex: (51) 99999-9999" inputmode="numeric" maxlength="15"
+                        autocomplete="tel">
+                </div>
+                <div class="campo">
+                    <label>EMAIL:</label>
+                    <input type="email" id="email" placeholder="Ex: Noxxus@gmail.com">
+                </div>
+                <div class="botoes">
+                    <button type="button" class="botao-vender" onclick="abrirPopup('vender')">VENDER</button>
+                    <button type="button" class="botao-comprar" onclick="abrirPopup('comprar')">COMPRAR</button>
+                </div>
+            </form>
+        </section>
+    </main>
+ 
+    <div class="redes-sociais">
+        <a href="https://wa.me/5551992035646?text=Olá! Gostaria de conversar com um corretor(a)!!" target="_blank"
+            title="WhatsApp">
+            <img src="img/whats.logo.jpeg" alt="WhatsApp">
+        </a>
+        <a href="https://www.instagram.com/noxxus_imob/" target="_blank" title="Instagram">
+            <img src="img/insta-logo.jpeg" alt="Instagram">
+        </a>
+    </div>
+ 
+    <div id="overlay" class="fundo-escuro" onclick="fecharPopup()"></div>
+    <div id="popup" class="popup">
+        <button class="fechar" onclick="fecharPopup()">✕</button>
+        <div class="icone"></div>
+        <h2 class="titulo" id="popup-titulo">Olá!</h2>
+        <p class="texto" id="popup-texto"></p>
+        <a id="popup-link" href="#" target="_blank" class="botao-whatsapp">Falar no WhatsApp</a>
+    </div>
+ 
+    <script src="js/script.js"></script>
+</body>
+ 
+</html>
